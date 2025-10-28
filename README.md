@@ -19,4 +19,6 @@ Perfect for learning:
 
 ---
 
-
+![wallet aggregator](<wallet aggregator.png>)
+[![Go Report Card](https://goreportcard.com/badge/github.com/<your-username>/wallet-service)](https://goreportcard.com/report/github.com/<your-username>/wallet-service)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
