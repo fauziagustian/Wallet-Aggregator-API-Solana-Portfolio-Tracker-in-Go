@@ -1,0 +1,11 @@
+First run
+go build -o wallet-service.exe ./cmd
+
+windows : 
+wallet-service.exe
+
+linux : 
+./wallet-service
+
+or if you run on local windows or linux :
+go run ./cmd/main.go 
